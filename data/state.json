@@ -5,8 +5,8 @@
       "pushedAt": "2026-11-06T03:32:15Z",
       "analyzedAt": "2026-11-07T00:01:35.773Z",
       "status": "failed",
-      "failures": 26,
-      "error": "claude 호출 시간 초과 (300000ms)"
+      "failures": 27,
+      "error": "claude 종료 코드 1\n"
     },
     "racing-platform-backend-api-argocd-deploy-docs": {
       "pushedAt": "2026-05-13T21:07:56Z",
