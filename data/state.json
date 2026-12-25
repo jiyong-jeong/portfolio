@@ -5,7 +5,7 @@
       "pushedAt": "2026-11-06T03:32:15Z",
       "analyzedAt": "2026-11-07T00:01:35.773Z",
       "status": "failed",
-      "failures": 39,
+      "failures": 40,
       "error": "claude 종료 코드 1\n"
     },
     "racing-platform-backend-api-argocd-deploy-docs": {
@@ -618,7 +618,7 @@
       "pushedAt": "1970-01-01T00:00:00Z",
       "analyzedAt": "2026-12-21T00:00:19.936Z",
       "status": "failed",
-      "failures": 4,
+      "failures": 5,
       "error": "claude 종료 코드 1\n"
     }
   }
